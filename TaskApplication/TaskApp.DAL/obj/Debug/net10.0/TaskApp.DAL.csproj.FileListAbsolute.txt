@@ -1,0 +1,17 @@
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.DAL.deps.json
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.DAL.runtimeconfig.json
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.DAL.dll
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.DAL.pdb
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.Model.dll
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\bin\Debug\net10.0\TaskApp.Model.pdb
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.csproj.AssemblyReference.cache
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.AssemblyInfoInputs.cache
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.AssemblyInfo.cs
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp..DFC034F7.Up2Date
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.dll
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\refint\TaskApp.DAL.dll
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.pdb
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\TaskApp.DAL.genruntimeconfig.cache
+C:\Users\VINKS\source\repos\TaskApplication\TaskApp.DAL\obj\Debug\net10.0\ref\TaskApp.DAL.dll

@@ -1,0 +1,24 @@
+[
+  {
+    "ContainingType": "TaskApplicationWebAPI.Controllers.TaskController",
+    "Method": "GetTaskList",
+    "RelativePath": "task/Task",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "EndpointName": "GetTenTask"
+  },
+  {
+    "ContainingType": "TaskApplicationWebAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
