@@ -7,6 +7,7 @@ namespace TaskApp.DAL
     {
         public TaskApplicationContext CreateDbContext(string[] args)
         {
+        int a = 10;
             var optionsBuilder = new DbContextOptionsBuilder<TaskApplicationContext>();
             optionsBuilder.UseSqlServer("server=(localdb)\\MSSQLLocalDB;Database=Task1;Trusted_Connection=True;");
 
